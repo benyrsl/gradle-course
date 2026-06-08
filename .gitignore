@@ -1,0 +1,10 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Node (only if you ever run npx serve / install anything)
+node_modules/
+
+# Local env
+.env

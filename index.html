@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gradle Mastery — An Interactive Course</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-logo">G</div>
+      <div class="brand-text">
+        <h1>Gradle Mastery</h1>
+        <p>Interactive course</p>
+      </div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>Your progress</span>
+        <span id="progressPct">0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <nav class="lesson-nav" id="lessonNav"></nav>
+
+    <div class="sidebar-footer">
+      <button id="resetProgress" class="reset-btn">Reset progress</button>
+    </div>
+  </aside>
+
+  <main class="content" id="content">
+    <article class="lesson" id="lesson"></article>
+
+    <div class="lesson-controls">
+      <button id="prevBtn" class="ctrl-btn secondary">← Previous</button>
+      <button id="completeBtn" class="ctrl-btn complete">Mark complete ✓</button>
+      <button id="nextBtn" class="ctrl-btn primary">Next →</button>
+    </div>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="course-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
